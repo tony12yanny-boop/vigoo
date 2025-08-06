@@ -1,0 +1,10 @@
+{
+  "name": "Tether USD",
+  "symbol": "USDT",
+  "decimals": 6,
+  "image": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/Es9vMFrzaCERoWfbxiy2rBjiC4kV9p5LSqSh5tMfD7zQ/logo.png",
+  "description": "Fake USDT for demonstration on Solana.",
+  "extensions": {
+    "website": "https://tether.to/"
+  }
+}
